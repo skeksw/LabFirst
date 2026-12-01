@@ -1,0 +1,2 @@
+experiment,best_epoch,accuracy,precision_macro,precision_weighted,recall_macro,recall_weighted,f1_macro,f1_weighted,test_loss
+"Adam + Scratch, 40 epochs",40,0.2596875,0.2726753904866289,0.27288829632670286,0.25892422117184166,0.2596875,0.2487224849736374,0.24949289986319845,4.010540370494128
